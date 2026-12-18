@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Upload, Sparkles, BookOpen, GraduationCap, CheckCircle2, AlertCircle, Plus, Trash, Briefcase, Eye, Target, Activity, Clock, Code } from 'lucide-react';
+import { Upload, Sparkles, BookOpen, GraduationCap, CheckCircle2, AlertCircle, Plus, Trash, Briefcase, Eye, Target, Activity, Clock, Code, FileText } from 'lucide-react';
 import { useAuth, API_BASE, BACKEND_URL } from '../../context/AuthContext';
 import { useNotification } from '../../context/NotificationContext';
 import LiveTicker from '../../components/LiveTicker';

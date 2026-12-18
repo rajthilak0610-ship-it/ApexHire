@@ -210,7 +210,7 @@ const AdminJobs = () => {
         });
 
         // Dynamic Skill Ratio (0% to 100%)
-        let skillMatchRatio = 0;
+        let skillMatchRatio;
         if (combinedKeywords.length > 0) {
           skillMatchRatio = (matchCount / combinedKeywords.length) * 100;
         } else {

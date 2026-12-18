@@ -429,7 +429,7 @@ const styles = {
   email: { fontSize: '0.8rem', color: 'var(--text-muted)' },
   skillsWrap: { display: 'flex', flexWrap: 'wrap', gap: '0.4rem' },
   skillTag: { background: 'var(--bg-base)', border: '1px solid var(--border-color)', padding: '0.2rem 0.5rem', borderRadius: '4px', fontSize: '0.75rem', color: 'var(--text-secondary)' },
-  scoreWrap: { display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'var(--bg-base)', padding: '0.3rem 0.6rem', borderRadius: '50px', display: 'inline-flex', border: '1px solid var(--border-color)' },
+  scoreWrap: { alignItems: 'center', gap: '0.5rem', background: 'var(--bg-base)', padding: '0.3rem 0.6rem', borderRadius: '50px', display: 'inline-flex', border: '1px solid var(--border-color)' },
   scoreText: { fontSize: '0.85rem', fontWeight: '600', color: 'var(--text-primary)' },
   badgeSuccess: { background: 'rgba(16,185,129,0.1)', color: 'var(--success)', padding: '0.2rem 0.6rem', borderRadius: '50px', fontSize: '0.75rem', fontWeight: '600', display: 'inline-block' },
   badgeWarning: { background: 'rgba(245,158,11,0.1)', color: 'var(--warning)', padding: '0.2rem 0.6rem', borderRadius: '50px', fontSize: '0.75rem', fontWeight: '600', display: 'inline-block' },
